@@ -18,11 +18,15 @@ This configuration file is broken into several different sections. Each
 section is independent of the other sections and can occur in any order
 within the document.
 
+> **Note**
+>
+> Relative paths are from the tomcat home directory.
+
 Global Configuration Entries
 ============================
 
 These are settings used by the controller application for global things
-like locations and names. Relative paths are relative from the tomcat home directory.
+like locations and names.
 
 
     <!-- The server side storage directory for datafiles -->
