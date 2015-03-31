@@ -37,29 +37,29 @@ Global Properties
 
 Name
 
-:   The name of the Project. This must be unique.
+    The name of the Project. This must be unique.
 
 Simulation Time
 
-:   This is the length of the test and should be filled in if the
+    This is the length of the test and should be filled in if the
     `Simulation Time Reached` option is chosen. If
     `Scripts Loops Completed` is chosen, this field is ignored.
 
 Ramp Time
 
-:   This is how quickly test users should be added. For example, if the
+    This is how quickly test users should be added. For example, if the
     total number of Users is 3000, the Ramp Time is 15 minutes, and the
     User Increment is 1, then 3.33 users will be added every second.
 
 Owner
 
-:   The owner of this Project. Owners and Adminstrators have specific
+    The owner of this Project. Owners and Adminstrators have specific
     rights to Projects within Intuit Tank. See Security for more
     information.
 
 Total Users
 
-:   This is a read oly field that will total the users for all the
+    This is a read oly field that will total the users for all the
     regions configured on the `Users And Times` tab.
 
 Users And Times
@@ -71,13 +71,13 @@ terminated.
 
 Users
 
-:   Enter the number of users for each Amazon EC2 region to simulate.
+    Enter the number of users for each Amazon EC2 region to simulate.
     Regions are the Amazon data center locations. Available regions are
     configured by the administrator.
 
 Run Scripts Until
 
-:   -   Simulation Time Reached
+    -   Simulation Time Reached
         - Run scripts until simulation time has been reached. Will run
         trough the script once in its entirety regardless of the
         simulation time ant then continur running the last script group
@@ -87,7 +87,7 @@ Run Scripts Until
 
 Workload Type
 
-:   -   Increasing
+    -   Increasing
         - Users will be added for the length of time specified in the
         Ramp Time field, after which the test will run at steady state
         with the number of Total Users until Simulation Time or Script
@@ -97,12 +97,12 @@ Workload Type
 
 Initial Users
 
-:   The number of users to simulate immediately when the test starts.
+    The number of users to simulate immediately when the test starts.
     The typical value is 0.
 
 User Increment
 
-:   The number of users to add at a time during the Ramp Time. The
+    The number of users to add at a time during the Ramp Time. The
     typical value is 1.
 
 Scripts and Test Plans
@@ -227,31 +227,31 @@ will automatically be taken to the Job Queue tab.
 
 Name
 
-:   The name of the job.
+    The name of the job.
 
 Logging Profile
 
-:   How verbose the agent logs should be.
+    How verbose the agent logs should be.
 
 Stop Behavior
 
-:   Where you want the script to exit when stop command is issued.
+    Where you want the script to exit when stop command is issued.
 
 Location
 
-:   Where the test is running. Configured by the administrator.
+    Where the test is running. Configured by the administrator.
 
 Agent Instance Type
 
-:   The instance type for the agent.
+    The instance type for the agent.
 
 Max Users per Agent
 
-:   The number of users each agent should run.
+    The number of users each agent should run.
 
 Assign Elastic Ips
 
-:   Whether the agents should use an elastic ip that you have reserved.
+    Whether the agents should use an elastic ip that you have reserved.
     If no ips are available, then the agent will not get an Elastic IP.
 
 > **Note**

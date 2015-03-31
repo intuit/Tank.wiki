@@ -10,5 +10,3 @@ administrators to complete tasks within Intuit Tank. These tasks include
 importing and editing test scripts, working with import filters, setting
 up data files, working with projects, and administering users.
 
-NOTE: This document is currently a work in progress and as such is very
-incomplete.
