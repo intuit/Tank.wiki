@@ -72,22 +72,22 @@ Modifying a script
 Click on the name of the script of the edit icon of the script you wish
 to edit. This will take you to the edit script form.
 
-Name
+* Name
 
-:   The name of the script. This is an in-place editor. Simply click the
+    The name of the script. This is an in-place editor. Simply click the
     name once to enter edit mode.
 
-Product
+* Product
 
-:   The name of the product this script belongs to.
+    The name of the product this script belongs to.
 
-Owner
+* Owner
 
-:   The user who owns the script.
+    The user who owns the script.
 
-Comments
+* Comments
 
-:   Comments are accessed by the comments button on the toolbar.
+    Comments are accessed by the comments button on the toolbar.
 
 > **Note**
 >
@@ -190,51 +190,51 @@ we go through the steps of adding a new request, we will go over what
 makes up the basic request. First will start with the fields that can
 make up a request:
 
-Host
+* Host
 
-:   You can enter either the FQDN, IP address or variable for the
+    You can enter either the FQDN, IP address or variable for the
     hostname. When you use a variable you need to add the & symbol at
     the beginning of the variable. (e.g. @webserver) You can specify the
     port by appending a :[port] to the host. e.g. server.domain.com:9001
 
-Protocol
+* Protocol
 
-:   Supported protocols HTTP or HTTPS
+    Supported protocols HTTP or HTTPS
 
-Path
+* Path
 
-:   The path to the requested resource. The path can also be
+    The path to the requested resource. The path can also be
     parameterize with variables.
 
-    #function.string.concat./services/goldmember/.@authid.:0/.@appserver.:.@port./ajax/logEmail
+    `#{rootContext}/ajax/logEmail`
 
-Method
+* Method
 
-:   Supported methods GET or POST
+    Supported methods GET or POST
 
-Query String
+* Query String
 
-:   The query parameters expressed as key value pairs that get appended
+    The query parameters expressed as key value pairs that get appended
     to the url.
 
-Post Data
+* Post Data
 
-:   Parameters expressed as key value pairs that get posted in the body
+    Parameters expressed as key value pairs that get posted in the body
     of the request.
 
-Group
+* Group
 
-:   Allows you to group requests under a label. Grouping is used with
+    Allows you to group requests under a label. Grouping is used with
     "On Failure". Note: This field is optional.
 
-Logging
+* Logging
 
-:   This field is used to gather response times on a specific request.
+    This field is used to gather response times on a specific request.
     Note: This field is optional.
 
-On Failure
+* On Failure
 
-:   Defines what action to take next when a response validation has
+    Defines what action to take next when a response validation has
     failed. The following are the 5 actions that can be taken by the
     tool when validation has failed: o Abort Script, goto next Script
     (Default) – The virtual user will skip to the next script defined in
@@ -245,9 +245,9 @@ On Failure
     Goto Group – Jumps to the first step with the group label o
     Terminate user – The virtual user is terminated.
 
-Name
+* Name
 
-:   Allows a user to uniquely label a request. (i.e. Login request,
+    Allows a user to uniquely label a request. (i.e. Login request,
     Signout request or Print Request). Note: This field is optional.
 
 1.  To add a Request, click on the appropriate button or the link to
@@ -340,17 +340,17 @@ too complex for the normal operations.
 Logic step scripts are written in javascript. They have access to the
 following objects:
 
-Variables
+* Variables
 
-:   The current variables in the test plan execution.
+    The current variables in the test plan execution.
 
-Request
+* Request
 
-:   The previous request in the test plan execution.
+    The previous request in the test plan execution.
 
-Response
+* Response
 
-:   The previous response in the test plan execution.
+    The previous response in the test plan execution.
 
 > **Note**
 >
@@ -360,31 +360,31 @@ Response
 Control flow is controlled by setting the 'action' output parameter in
 the ioBean. Handled values are:
 
-goto:[groupName]
+* goto:[groupName]
 
-:   Jump to a group within the script with the specified name.
+    Jump to a group within the script with the specified name.
 
-restartPlan
+* restartPlan
 
-:   Restart the test plan from the start.
+    Restart the test plan from the start.
 
-abortScriptGroup
+* abortScriptGroup
 
-:   Aborts the current script group and proceeds to the next script
+    Aborts the current script group and proceeds to the next script
     group.
 
-abortScript
+* abortScript
 
-:   Aborts the current script and proceeds to the next script.
+    Aborts the current script and proceeds to the next script.
 
-abortGroup
+* abortGroup
 
-:   Aborts the current group within a script and proceeds to the next
+    Aborts the current group within a script and proceeds to the next
     request after the current group.
 
-terminateUser
+* terminateUser
 
-:   Terminates the current user.
+    Terminates the current user.
 
 > **Note**
 >
