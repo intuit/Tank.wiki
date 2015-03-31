@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/intuit/tank/master/src/TankLogo.gif)
+![](images/TankLogo.gif)
 
 [Introduction](Installation_Guide_Introduction) | [Contents](Installation_Guide) | [Environment](Installation_Guide_Environment)
 

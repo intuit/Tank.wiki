@@ -1,2 +1,4 @@
 ### Contents
-[Installation Guide](Installation_Guide)
+* [Installation Guide](Installation_Guide)
+* [User Guide](User_Guide)
+* [FAQ](FAQ)
