@@ -18,38 +18,38 @@ See [Administration](#admin) section.
 Roles
 =====
 
-Guest
+* Guest
 
-:   "Guest" is a default role assigned to all users. Guests are capable
+    "Guest" is a default role assigned to all users. Guests are capable
     of viewing any type of entity on Intuit Tank, however they are
     unable to create or edit any entities.
 
-User
+* User
 
-:   "User" is another default role assigned to all users. Users can
+    "User" is another default role assigned to all users. Users can
     create `Scripts`, `Projects`, `Filters`, and `Filter Groups`, as
     well as upload `Data Files`; however, Users may only edit entities
     of which they are the owner.
 
-Project Manager
+* Project Manager
 
-:   Intuit Tank users with the "Project Manager" role are responsible
+    Intuit Tank users with the "Project Manager" role are responsible
     for maintaining Intuit Tank `Projects`. While they are unable to
     create `Scripts` or `Filters/Filter Groups`, they have the ability
     to make edits to other users' `Projects` as well as control that
     `Project's` Job Queue.
 
-Script Manager
+* Script Manager
 
-:   Intuit Tank users with the "Script Manager" role are responsible for
+    Intuit Tank users with the "Script Manager" role are responsible for
     upkeep of `Scripts`, `Filters`, and `Filter Groups`. Script Managers
     are unable to create `Projects` or control jobs; however, they have
     permission to edit other users' `Scripts` and
     `Filters/Filter Groups`.
 
-Job Manager
+* Job Manager
 
-:   Intuit Tank users with the "Job Manager" role are responsible for
+    Intuit Tank users with the "Job Manager" role are responsible for
     controlling jobs in the Agent Tracker/Job Queue. For example, they
     can choose to `run` or `delete` a job in the Job Queue, however,
     they may not create or edit the `Project`.
@@ -57,15 +57,15 @@ Job Manager
 Permissions
 ===========
 
-  *Member Role*     *Create*   *Delete*   *Modify*   *Read*
-  ----------------- ---------- ---------- ---------- --------
-  Guest             NO         NO         NO         YES
-  User              YES        NO         NO         YES
-  Script Manager    NO         NO         NO         YES
-  Project Manager   YES        YES        YES        YES
-  Job Manager       NO         NO         NO         YES
+  *Member Role*     | *Create*   | *Delete*   | *Modify*   | *Read*
+  ----------------- | ---------- | ---------- | ---------- | --------
+  Guest             | NO         | NO         | NO         | YES
+  User              | YES        | NO         | NO         | YES
+  Script Manager    | NO         | NO         | NO         | YES
+  Project Manager   | YES        | YES        | YES        | YES
+  Job Manager       | NO         | NO         | NO         | YES
 
-  : `Projects`
+   `Projects`
 
   *Member Role*     *Create*   *Delete*   *Modify*   *Read*
   ----------------- ---------- ---------- ---------- --------
