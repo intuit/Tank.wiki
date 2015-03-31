@@ -1,6 +1,13 @@
 ![](images/TankLogo.gif)
 
-[Introduction](Installation_Guide_Introduction) | [Contents](Installation_Guide) | [Environment](Installation_Guide_Environment)
+[Contents](Installation_Guide) 
+| [Preface](Installation_Guide_Preface)
+| [Introduction](Installation_Guide_Introduction)
+| Architecture
+| [Environment](Installation_Guide_Environment)
+| [Standalone](Installation_Guide_Standalone)
+| [Deployment](Installation_Guide_Deployment)
+| [Configuration](Installation_Guide_Configuration)
 
 Architecture
 ============
@@ -12,8 +19,8 @@ cloud-based services is assumed.
 Cloud Services Used
 ===================
 
-EC2
-:   Elastic Compute Cloud (EC2) is the service that is used to create
+* EC2
+    Elastic Compute Cloud (EC2) is the service that is used to create
     compute resources to drive load (agents). There are several parts of
     this service used.
     -   Instances are the actual compute resources used to run load.
@@ -26,23 +33,32 @@ EC2
         agents to the datacenter.
     -   Volumes are used for persisted data that is not stored in S3.
 
-S3
-:   Simple Storage Service is used to store document-based items such as
+* S3
+    Simple Storage Service is used to store document-based items such as
     data files and response time reports.
 
-DynamoDb
-:   DynamoDb is a key value data store used to collect response metrics
+* DynamoDb
+    DynamoDb is a key value data store used to collect response metrics
     during the execution of a test. They are typically aggregated after
     the test is run.
 
-RDS
-:   Relational Data Service (Mysql) is used to store the meta data about
+* RDS
+    Relational Data Service (Mysql) is used to store the meta data about
     the projects including scripts, filters, and project configuration
     used by the controller.
 
-IAM
-:   Identity and access management is used to control access and
+* IAM
+    Identity and access management is used to control access and
     permissions to cloud resources.
 
 Most of the above service can be replaced using local services if need
 be.
+
+[Contents](Installation_Guide) 
+| [Preface](Installation_Guide_Preface)
+| [Introduction](Installation_Guide_Introduction)
+| Architecture
+| [Environment](Installation_Guide_Environment)
+| [Standalone](Installation_Guide_Standalone)
+| [Deployment](Installation_Guide_Deployment)
+| [Configuration](Installation_Guide_Configuration)

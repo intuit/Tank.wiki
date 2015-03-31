@@ -1,6 +1,13 @@
 ![](images/TankLogo.gif)
 
-[Contents](Installation_Guide) | [Introduction](Installation_Guide_Introduction)
+[Contents](Installation_Guide) 
+| Preface
+| [Introduction](Installation_Guide_Introduction)
+| [Architecture](Installation_Guide_Architecture)
+| [Environment](Installation_Guide_Environment)
+| [Standalone](Installation_Guide_Standalone)
+| [Deployment](Installation_Guide_Deployment)
+| [Configuration](Installation_Guide_Configuration)
 
 
 Preface
@@ -20,3 +27,12 @@ Intuit Tank is meant to be a load test solution and is not currently
 optimized for functional testing. This does not mean that it is not
 useful for functional testing, but many of the functional testing
 paradigms and tools may be lacking.
+
+[Contents](Installation_Guide) 
+| Preface
+| [Introduction](Installation_Guide_Introduction)
+| [Architecture](Installation_Guide_Architecture)
+| [Environment](Installation_Guide_Environment)
+| [Standalone](Installation_Guide_Standalone)
+| [Deployment](Installation_Guide_Deployment)
+| [Configuration](Installation_Guide_Configuration)

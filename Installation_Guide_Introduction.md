@@ -1,6 +1,13 @@
 ![](images/TankLogo.gif)
 
-[Preface](Installation_Guide_Preface) | [Contents](Installation_Guide) | [Architecture](Installation_Guide_Architecture)
+[Contents](Installation_Guide) 
+| [Preface](Installation_Guide_Preface)
+| Introduction
+| [Architecture](Installation_Guide_Architecture)
+| [Environment](Installation_Guide_Environment)
+| [Standalone](Installation_Guide_Standalone)
+| [Deployment](Installation_Guide_Deployment)
+| [Configuration](Installation_Guide_Configuration)
 
 Introduction
 ============
@@ -23,3 +30,12 @@ Optional components can include a log aggregator as well as other
 instances to be started at the beginning of a test. These are configured
 in the settings.xml and can be stopped and re-used or terminated at the
 end of a test.
+
+[Contents](Installation_Guide) 
+| [Preface](Installation_Guide_Preface)
+| Introduction
+| [Architecture](Installation_Guide_Architecture)
+| [Environment](Installation_Guide_Environment)
+| [Standalone](Installation_Guide_Standalone)
+| [Deployment](Installation_Guide_Deployment)
+| [Configuration](Installation_Guide_Configuration)

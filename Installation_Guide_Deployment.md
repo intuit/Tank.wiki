@@ -1,6 +1,13 @@
 ![](images/TankLogo.gif)
 
-[Standalone](Installation_Guide_Standalone) | [Contents](Installation_Guide) | [Configuration](Installation_Guide_Configuration)
+[Contents](Installation_Guide) 
+| [Preface](Installation_Guide_Preface)
+| [Introduction](Installation_Guide_Introduction)
+| [Architecture](Installation_Guide_Architecture)
+| [Environment](Installation_Guide_Environment)
+| [Standalone](Installation_Guide_Standalone)
+| Deployment
+| [Configuration](Installation_Guide_Configuration)
 
 Deployment
 ==========
@@ -16,3 +23,12 @@ Deployment can also be done via Cloudformation scripts that create new
 controller resources and then switching the load balancer to point at
 the new resource. This is the preferred method as it requires no
 downtime.
+
+[Contents](Installation_Guide) 
+| [Preface](Installation_Guide_Preface)
+| [Introduction](Installation_Guide_Introduction)
+| [Architecture](Installation_Guide_Architecture)
+| [Environment](Installation_Guide_Environment)
+| [Standalone](Installation_Guide_Standalone)
+| Deployment
+| [Configuration](Installation_Guide_Configuration)

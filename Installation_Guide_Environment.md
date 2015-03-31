@@ -1,6 +1,13 @@
 ![](images/TankLogo.gif)
 
-[Architecture](Installation_Guide_Architecture) | [Contents](Installation_Guide) | [Standalone](Installation_Guide_Standalone)
+[Contents](Installation_Guide) 
+| [Preface](Installation_Guide_Preface)
+| [Introduction](Installation_Guide_Introduction)
+| [Architecture](Installation_Guide_Architecture)
+| Environment
+| [Standalone](Installation_Guide_Standalone)
+| [Deployment](Installation_Guide_Deployment)
+| [Configuration](Installation_Guide_Configuration)
 
 Standard Environment
 ====================
@@ -270,3 +277,13 @@ Create Agent AMI
     from the Instance Actions dropdown in the toolbar area.
 11. Give it an appropriate name such as Intuit Tank Agent and click OK.
 12. After the instance is ready, terminate the instance you started.
+
+
+[Contents](Installation_Guide) 
+| [Preface](Installation_Guide_Preface)
+| [Introduction](Installation_Guide_Introduction)
+| [Architecture](Installation_Guide_Architecture)
+| Environment
+| [Standalone](Installation_Guide_Standalone)
+| [Deployment](Installation_Guide_Deployment)
+| [Configuration](Installation_Guide_Configuration)

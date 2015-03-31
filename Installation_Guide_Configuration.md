@@ -1,6 +1,13 @@
 ![](images/TankLogo.gif)
 
-[Deployment](Installation_Guide_Deployment) | [Contents](Installation_Guide)
+[Contents](Installation_Guide) 
+| [Preface](Installation_Guide_Preface)
+| [Introduction](Installation_Guide_Introduction)
+| [Architecture](Installation_Guide_Architecture)
+| [Environment](Installation_Guide_Environment)
+| [Standalone](Installation_Guide_Standalone)
+| [Deployment](Installation_Guide_Deployment)
+| Configuration
 
 Configuration
 =============
@@ -306,3 +313,12 @@ These are settings for security and access control.
             </user>
           </users>
         </security>
+        
+[Contents](Installation_Guide) 
+| [Preface](Installation_Guide_Preface)
+| [Introduction](Installation_Guide_Introduction)
+| [Architecture](Installation_Guide_Architecture)
+| [Environment](Installation_Guide_Environment)
+| [Standalone](Installation_Guide_Standalone)
+| [Deployment](Installation_Guide_Deployment)
+| Configuration

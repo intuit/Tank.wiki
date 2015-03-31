@@ -1,6 +1,13 @@
 ![](images/TankLogo.gif)
 
-[Environment](Installation_Guide_Environment) | [Contents](Installation_Guide) | [Deployment](Installation_Guide_Deployment)
+[Contents](Installation_Guide) 
+| [Preface](Installation_Guide_Preface)
+| [Introduction](Installation_Guide_Introduction)
+| [Architecture](Installation_Guide_Architecture)
+| [Environment](Installation_Guide_Environment)
+| Standalone
+| [Deployment](Installation_Guide_Deployment)
+| [Configuration](Installation_Guide_Configuration)
 
 Standalone
 ==========
@@ -92,3 +99,12 @@ script.
     `unzip agent-standalone-pkg.zip`
 
 3.  Read the README.txt for further instructions
+
+[Contents](Installation_Guide) 
+| [Preface](Installation_Guide_Preface)
+| [Introduction](Installation_Guide_Introduction)
+| [Architecture](Installation_Guide_Architecture)
+| [Environment](Installation_Guide_Environment)
+| Standalone
+| [Deployment](Installation_Guide_Deployment)
+| [Configuration](Installation_Guide_Configuration)
