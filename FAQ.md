@@ -1,3 +1,5 @@
+![](wiki/images/TankLogo.gif)
+
 # FAQ
 * [Do I need to run Tank in AWS?](#faq1)
 * [Can I run the mysql database locally instead of RDS?](#faq2)
