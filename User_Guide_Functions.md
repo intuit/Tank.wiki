@@ -40,13 +40,15 @@ ioFunctions
 
 
 * getCSVData(String fileName) -- Gets the value of the first columnNumber from the specified csv file. equivalent of calling getCSVData(fileName, 0, false)  
+    
     Parameters:
     1.  fileName: String indicating the name of the csv file to read
         data from.
-> **Example**
->
->`#{ioFunctions.getCSVData('myData.csv')}`  
->returns the first column in the csv file myData.csv.
+        
+    > **Example**
+    >
+    >`#{ioFunctions.getCSVData('myData.csv')}`  
+    >returns the first column in the csv file myData.csv.
 
 * getCSVData(String fileName, int columnIndex) -- Gets the value of the specified columnNumber from the specified csv
     file. equivalent of calling getCSVData(fileName, columnIndex, false)
