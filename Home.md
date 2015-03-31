@@ -1,4 +1,4 @@
-![](images/TankLogo.gif)
+![](wiki/images/TankLogo.gif)
 
 
 Tank is a cloud-native performance testing tool that Intuit developed to drive massive load ad a reasonable cost.
