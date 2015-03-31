@@ -1,5 +1,5 @@
 ![](https://raw.githubusercontent.com/intuit/tank/master/src/TankLogo.gif)
-[Contents](Installation_Guide) | [Introduction](Introduction)
+[Contents](Installation_Guide) | [Introduction](Installation_Guide_Introduction)
 
 
 Preface
