@@ -1,6 +1,16 @@
 ![](images/TankLogo.gif)
 
-[Filters](User_Guide_Filter) | [Contents](User_Guide) | [Functions](User_Guide_Functions)
+[Contents](User_Guide)
+| [Preface](User_Guide_Preface)
+| [Introduction](User_Guide_Introduction)
+| [Projects](User_Guide_Project)
+| [Scripts](User_Guide_Script)
+| [Filters](User_Guide_Filter)
+| Datafiles
+| [Functions](User_Guide_Functions)
+| [Tools](User_Guide_Tools)
+| [Users](User_Guide_User)
+| [Admin](User_Guide_Admin)
 
 Data Files 
 =========
@@ -57,3 +67,15 @@ Uploading Data Files
 3.  Click either Upload or the arrow next to the box to upload the data
     file. You can also click the cancel button if you choose not to
     upload the data file.
+    
+[Contents](User_Guide)
+| [Preface](User_Guide_Preface)
+| [Introduction](User_Guide_Introduction)
+| [Projects](User_Guide_Project)
+| [Scripts](User_Guide_Script)
+| [Filters](User_Guide_Filter)
+| Datafiles
+| [Functions](User_Guide_Functions)
+| [Tools](User_Guide_Tools)
+| [Users](User_Guide_User)
+| [Admin](User_Guide_Admin)

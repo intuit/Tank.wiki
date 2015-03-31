@@ -1,6 +1,16 @@
 ![](images/TankLogo.gif)
 
-[Datafiles](User_Guide_Datafile) | [Contents](User_Guide) | [Tools](User_Guide_Tools)
+[Contents](User_Guide)
+| [Preface](User_Guide_Preface)
+| [Introduction](User_Guide_Introduction)
+| [Projects](User_Guide_Project)
+| [Scripts](User_Guide_Script)
+| [Filters](User_Guide_Filter)
+| [Datafiles](User_Guide_Datafile)
+| Functions
+| [Tools](User_Guide_Tools)
+| [Users](User_Guide_User)
+| [Admin](User_Guide_Admin)
 
 Functions and Variables
 =======================
@@ -434,3 +444,15 @@ Tax Functions
     >
     >`#{taxFunctions.getSsn(562000000)}`  
     >returns the next ssn requested after the given number.
+
+[Contents](User_Guide)
+| [Preface](User_Guide_Preface)
+| [Introduction](User_Guide_Introduction)
+| [Projects](User_Guide_Project)
+| [Scripts](User_Guide_Script)
+| [Filters](User_Guide_Filter)
+| [Datafiles](User_Guide_Datafile)
+| Functions
+| [Tools](User_Guide_Tools)
+| [Users](User_Guide_User)
+| [Admin](User_Guide_Admin)

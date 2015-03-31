@@ -1,6 +1,16 @@
 ![](images/TankLogo.gif)
 
-[Tools](User_Guide_Tools) | [Contents](User_Guide) | [Admin](User_Guide_Admin)
+[Contents](User_Guide)
+| [Preface](User_Guide_Preface)
+| [Introduction](User_Guide_Introduction)
+| [Projects](User_Guide_Project)
+| [Scripts](User_Guide_Script)
+| [Filters](User_Guide_Filter)
+| [Datafiles](User_Guide_Datafile)
+| [Functions](User_Guide_Functions)
+| [Tools](User_Guide_Tools)
+| Users
+| [Admin](User_Guide_Admin)
 
 Users and Groups
 ================
@@ -99,3 +109,14 @@ Permissions
   Job Manager       | NO         | NO         N/A        | YES
 
 
+[Contents](User_Guide)
+| [Preface](User_Guide_Preface)
+| [Introduction](User_Guide_Introduction)
+| [Projects](User_Guide_Project)
+| [Scripts](User_Guide_Script)
+| [Filters](User_Guide_Filter)
+| [Datafiles](User_Guide_Datafile)
+| [Functions](User_Guide_Functions)
+| [Tools](User_Guide_Tools)
+| Users
+| [Admin](User_Guide_Admin)
