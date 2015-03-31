@@ -1,4 +1,4 @@
-![](wiki/images/TankLogo.gif)
+![](images/TankLogo.gif)
 
 # FAQ
 * [Do I need to run Tank in AWS?](#faq1)
