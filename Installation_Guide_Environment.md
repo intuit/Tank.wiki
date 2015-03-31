@@ -1,4 +1,5 @@
 ![](https://raw.githubusercontent.com/intuit/tank/master/src/TankLogo.gif)
+
 [Architecture](Installation_Guide_Architecture) | [Contents](Installation_Guide) | [Standalone](Installation_Guide_Standalone)
 
 Standard Environment
