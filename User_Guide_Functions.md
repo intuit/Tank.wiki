@@ -58,10 +58,10 @@ ioFunctions
         data from.
     2.  columnIndex: Integer Zero indexed column number.
 
-> **Example**
->
->    `#{ioFunctions.getCSVData('myData.csv', 1, true)}`  
->    returns the second column in the csv file myData.csv.
+    > **Example**
+    >
+    >`#{ioFunctions.getCSVData('myData.csv', 1, true)}`  
+    >returns the second column in the csv file myData.csv.
 
 getCSVData(String fileName, int columnIndex, boolean loop) -- Gets the value of the specified columnNumber from the specified csv
     file.
@@ -73,10 +73,10 @@ getCSVData(String fileName, int columnIndex, boolean loop) -- Gets the value of 
     3.  loop: Boolean true to go back to the first line after all lines
         are read.
         
-> **Example**
->
->`#{ioFunctions.getCSVData('myData.csv', 1, true)}`
->returns the second column in the csv file myData.csv.
+    > **Example**
+    >
+    >`#{ioFunctions.getCSVData('myData.csv', 1, true)}`  
+    >returns the second column in the csv file myData.csv.
 
 getFileData(String fileName) -- Reads the specified file and returns it as a String.
 
@@ -84,8 +84,10 @@ getFileData(String fileName) -- Reads the specified file and returns it as a Str
     1.  fileName: String indicating the name of the csv file to read
         data from.
 
-    `#{ioFunctions.getFileData('myData.txt')}`
-    returns the contents of the file myData.txt as a String
+    > **Example**
+    >
+    >`#{ioFunctions.getFileData('myData.txt')}`  
+    >returns the contents of the file myData.txt as a String
 
 getFileBytes(String fileName) -- Reads the specified file and returns it as a byte array (byte[]).
     This function can only be used as input to another function that
@@ -95,8 +97,10 @@ getFileBytes(String fileName) -- Reads the specified file and returns it as a by
     1.  fileName: String indicating the name of the csv file to read
         data from.
 
-    `#{ioFunctions.getFileBytes('myData.txt')}`
-    returns the contents of the file myData.txt as a String
+    > **Example**
+    >
+    >`#{ioFunctions.getFileBytes('myData.txt')}`  
+    >returns the contents of the file myData.txt as a String
 
 String Functions
 ================
@@ -106,8 +110,10 @@ concat(String ... values) -- Concatenates the given strings
     Parameters:
     1.  values: Strings(comma seperated) The strings to concatenate
 
-    `#{stringFunctions.concat('Turbo', 'Scale', ' Rocks')}`
-    will return Intuit Tank Rocks
+    > **Example**
+    >
+    >`#{stringFunctions.concat('Turbo', 'Scale', ' Rocks')}`  
+    > returns Intuit Tank Rocks
 
 substring(String subject, int start, int stop) -- Returns a new string that is a substring of subject. The substring
     begins at the specified start and extends to the character at index
@@ -121,10 +127,13 @@ substring(String subject, int start, int stop) -- Returns a new string that is a
     3.  stop: Integer the index at which to end the substring(exclusive)
         (optional)
 
-    `#{stringFunctions.substring('hello world', 6)}`
-    returns world and
-    `#{stringFunctions.substring('hello world', 0, 5)}`
-    returns hello
+    > **Example**
+    >
+    >`#{stringFunctions.substring('hello world', 6)}`  
+    >returns world
+      
+    >`#{stringFunctions.substring('hello world', 0, 5)}`  
+    >returns hello
 
 substringBetween(String subject, String open, String close, int index) -- Returns the String that is nested in between two Strings.
 
@@ -139,10 +148,13 @@ substringBetween(String subject, String open, String close, int index) -- Return
         (required)
     4.  index: the zero based index of the string to return. (optional)
 
-    `#{stringFunctions.substringBetween('yabcz', 'y', 'z')}`
-    returns abc and
-    `#{stringFunctions.substringBetween('yabcz ydefz', 'y', 'z', 1)}`
-    returns def
+    > **Example**
+    >
+    >`#{stringFunctions.substringBetween('yabcz', 'y', 'z')}`  
+    >returns abc
+    >
+    >`#{stringFunctions.substringBetween('yabcz ydefz', 'y', 'z', 1)}`  
+    >returns def
 
 randomAlphaLower(int length) -- Generates a random string consisting of lower case alphabets of
     given length
@@ -154,7 +166,7 @@ randomAlphaUpper(int length) -- Generates a random string consisting of upper ca
     given length
 
     Parameters:
-    1.  
+    1.  length: Integer the length of the random string
 
 randomAlphaMixed(int length) -- Generates a random string consisting of lower and upper case
     alphabets of given length
@@ -197,11 +209,12 @@ userIdDate(int prefixLength, String format) -- Generates a Random String suitabl
     Parameters:
     1.  prefixLength: Integer (required) The number of characters to use
         for the prefix.
-    2.  format: String (required) The date format string to use. If
-        empty, will use default for locale.
+    2.  format: String (required) The date format string to use. 
 
-    `#{stringFunctions.userIdDate(4,'yyyy-MM-dd')}`
-    produces 'GdGE2011-11-15' on November 15, 2011
+        > **Example**
+    >
+    >`#{stringFunctions.userIdDate(4,'yyyy-MM-dd')}`  
+    >returns 'GdGE2011-11-15' on November 15, 2011
 
 userIdFromDate(int prefixLength, String format) -- Generates a Random String suitable for a user ID by combining a
     random character string and a date
@@ -209,11 +222,12 @@ userIdFromDate(int prefixLength, String format) -- Generates a Random String sui
     Parameters:
     1.  prefixLength: Integer (required) The number of characters to use
         for the prefix.
-    2.  format: String (required) The date format string to use. If
-        empty, will use default for locale.
+    2.  format: String (required) The date format string to use. 
 
-    `#{stringFunctions.userIdFromDate(4,'yyyy-MM-dd')}`
-    produces 'GdGE2011-11-15' on November 15, 2011
+    > **Example**
+    >
+    >`#{stringFunctions.userIdFromDate(4,'yyyy-MM-dd')}`  
+    >returns 'GdGE2011-11-15' on November 15, 2011
 
 userIdFromRange(int minId, int maxId) -- Generates a Integer user Id from the given range. Will distribute
     these ids equally among the different agents.
@@ -222,8 +236,10 @@ userIdFromRange(int minId, int maxId) -- Generates a Integer user Id from the gi
     1.  minId: Integer (required) The minmum id of the range.
     2.  maxId: Integer (required) The maximum id of the range.
 
-    `#{stringFunctions.userIdFromRange(1,1000)}`
-    produces an unique integer between 1 and 1000
+    > **Example**
+    >
+    >`#{stringFunctions.userIdFromRange(1,1000)}`  
+    >returns an unique integer between 1 and 1000
 
 toBase64(String toEncode) -- Will encode the given string to base64 format
 
@@ -256,8 +272,10 @@ addDays(int days, String format) -- Adds days to the current date.
     2.  format: String The date format string to use. If empty, will use
         default for locale.
 
-    `#{dateFunctions.addDays(5,'yyyy-MM-dd')}`
-    produces '2011-11-20' on November 15, 2011
+    > **Example**
+    >
+    >`#{dateFunctions.addDays(5,'yyyy-MM-dd')}`  
+    >returns '2011-11-20' on November 15, 2011
 
 currentDate(String format, String timeZone) -- Current Date. Get the current date.
 
@@ -268,15 +286,19 @@ currentDate(String format, String timeZone) -- Current Date. Get the current dat
         'America/Los\_Angeles', or 'GMT'). If empty, will use default
         for locale.
 
-    `#{dateFunctions.currentDate('yyyy-MM-dd', 'PST')}`
-    produces '2011-11-15' on November 15, 2014
+    > **Example**
+    >
+    >`#{dateFunctions.currentDate('yyyy-MM-dd', 'PST')}`  
+    >returns '2011-11-15' on November 15, 2014
 
 currentTimeMilis() -- Gets the current Time in miliseconds since January 1, 1970. (Unix
     epoch time)
 
-    Parameters:
-    `#{dateFunctions.currentTimeMilis()}`
-    produces a long number like '1357842009812'
+
+    > **Example**
+    >
+    >`#{dateFunctions.currentTimeMilis()}`  
+    >returns a long number like '1357842009812'
 
 Monetary Functions
 ==================
@@ -287,8 +309,10 @@ randomPositive(int length) -- Gets a random positive money amount.
     1.  length: Integer (required) The number of digits in the whole
         amount.
 
-    `#{monetaryFunctions.randomPositive(3)}`
-    produces a random monetary amount between 100.00 and 999.99
+    > **Example**
+    >
+    >`#{monetaryFunctions.randomPositive(3)}`  
+    >returns a random monetary amount between 100.00 and 999.99
 
 randomNegative(int length) -- Gets a random negative money amount.
 
@@ -296,8 +320,10 @@ randomNegative(int length) -- Gets a random negative money amount.
     1.  length: Integer (required) The number of digits in the whole
         amount.
 
-    `#{monetaryFunctions.randomNegative(3)}`
-    produces a random monetary amount between -100.00 and -999.99
+    > **Example**
+    >
+    >`#{monetaryFunctions.randomNegative(3)}`  
+    >returns a random monetary amount between -100.00 and -999.99
 
 Numeric Functions
 =================
@@ -308,16 +334,20 @@ add(double... values) -- Adds a list of values
     1.  values: Doubles (required) Variable number of number to add
         together.
 
-    `#{numericFunctions.add(3,2,6)}`
-    results in 3 + 2 + 6 = 11
+    > **Example**
+    >
+    >`#{numericFunctions.add(3,2,6)}`  
+    >returns 11 (3 + 2 + 6 = 11)
 
 subtract(double... values) -- Subtracts a list of values from the first value
 
     Parameters:
     1.  values: Doubles (required) Variable number of number to subtract
 
-    `#{numericFunctions.subtract(10,2,3)}`
-    results in 10 - 2 - 3 = 5
+    > **Example**
+    >
+    >`#{numericFunctions.subtract(10,2,3)}`  
+    >returns 5 (10 - 2 - 3 = 5)
 
 mod(int value, int modulo) -- Preforms a modulo operation, or the whole remainder of a division
     operation
@@ -326,8 +356,10 @@ mod(int value, int modulo) -- Preforms a modulo operation, or the whole remainde
     1.  value: Integer (required) The number ot modulo.
     2.  modulo: Integer (required) The.
 
-    `#{numericFunctions.mod(5,4)}`
-    results in 5 % 4 = 1
+    > **Example**
+    >
+    >`#{numericFunctions.mod(5,4)}`  
+    >returns 1 (5 % 4 = 1)
 
 randomPositiveWhole(int length) -- Gets a random positive integer value.
 
@@ -335,8 +367,10 @@ randomPositiveWhole(int length) -- Gets a random positive integer value.
     1.  length: Integer (required) The number of digits in the whole
         amount.
 
-    `#{numericFunctions.randomPositiveWhole(3)}`
-    produces a random value between 100 and 999
+    > **Example**
+    >
+    >`#{numericFunctions.randomPositiveWhole(3)}`  
+    >returns a random value between 100 and 999
 
 randomNegativeWhole(int length) -- Gets a random negative integer value.
 
@@ -344,8 +378,10 @@ randomNegativeWhole(int length) -- Gets a random negative integer value.
     1.  length: Integer (required) The number of digits in the whole
         amount.
 
-    `#{numericFunctions.randomNegativeWhole(3)}`
-    produces a random value between -100 and -999
+    > **Example**
+    >
+    >`#{numericFunctions.randomNegativeWhole(3)}`  
+    >returns a random value between -100 and -999
 
 randomPositiveFloat(int length, int decimalPlaces) -- Gets a random positive float value.
 
@@ -355,8 +391,10 @@ randomPositiveFloat(int length, int decimalPlaces) -- Gets a random positive flo
     2.  decimalPlaces: Integer (required) The number of digits after the
         decimal.
 
-    `#{numericFunctionS.randompPositiveFloat(3,2)}`
-    produces a random value between 100.00 and 999.99
+    > **Example**
+    >
+    >`#{numericFunctionS.randompPositiveFloat(3,2)}`  
+    >returns a random value between 100.00 and 999.99
 
 randomNegativeFloat(int length, int decimalPlaces) -- Gets a random negative float value.
 
@@ -366,8 +404,10 @@ randomNegativeFloat(int length, int decimalPlaces) -- Gets a random negative flo
     2.  decimalPlaces: Integer (required) The number of digits after the
         decimal.
 
-    `#{numericFunctions.randomNegativeFloat(3,2)}`
-    produces a random value between -100.00 and -999.00
+    > **Example**
+    >
+    >`#{numericFunctions.randomNegativeFloat(3,2)}`  
+    >returns a random value between -100.00 and -999.00
 
 random(int min, int max) -- Gets a random negative float value.
 
@@ -375,8 +415,10 @@ random(int min, int max) -- Gets a random negative float value.
     1.  min: Integer (optional) The minimum value to return. default 0.
     2.  max: Integer (required) maximum value to return.
 
-    `#{numericFunctions.random(4,10)}`
-    produces a random value between 4 and 10
+    > **Example**
+    >
+    >`#{numericFunctions.random(4,10)}`  
+    >returns a random value between 4 and 10
 
 Tax Functions
 =============
@@ -388,5 +430,7 @@ getSsn(long startSSN) -- Gets a valid Social Security Number starting at at spec
     Parameters:
     1.  startSSN: Integer The starting number to use as a ssn.
 
-    `#{taxFunctions.getSsn(562000000)}`
-    returns the next ssn requested after the given number.
+    > **Example**
+    >
+    >`#{taxFunctions.getSsn(562000000)}`  
+    >returns the next ssn requested after the given number.
