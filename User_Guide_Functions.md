@@ -9,7 +9,7 @@ Functions can be used to manipulate data during test execution. They can
 be used anywhere in place of a Value.
 
 Functions and Variables both use the same format. They start with either
-a `# or $ and then are enclosed in parentheses. e.g.
+a # or $ and then are enclosed in parentheses. e.g.
 `#{functionType.function(param, param2)}` or
 `${functionType.function(param, param2)}`. Variables have no parentheses.
 e.g. `${varName}`
@@ -46,6 +46,8 @@ getCSVData(String fileName) -- Gets the value of the first columnNumber from the
     1.  fileName: String indicating the name of the csv file to read
         data from.
 
+> **Example**
+>
 >`#{ioFunctions.getCSVData('myData.csv')}`
 >returns the first column in the csv file myData.csv.
 
@@ -57,6 +59,8 @@ getCSVData(String fileName, int columnIndex) -- Gets the value of the specified 
         data from.
     2.  columnIndex: Integer Zero indexed column number.
 
+> **Example**
+>
 >    `#{ioFunctions.getCSVData('myData.csv', 1, true)}`
 >    returns the second column in the csv file myData.csv.
 
@@ -69,9 +73,11 @@ getCSVData(String fileName, int columnIndex, boolean loop) -- Gets the value of 
     2.  columnIndex: Integer Zero indexed column number.
     3.  loop: Boolean true to go back to the first line after all lines
         are read.
->   Example:
->    `#{ioFunctions.getCSVData('myData.csv', 1, true)}`
->    returns the second column in the csv file myData.csv.
+        
+> **Example**
+>
+>`#{ioFunctions.getCSVData('myData.csv', 1, true)}`
+>returns the second column in the csv file myData.csv.
 
 getFileData(String fileName) -- Reads the specified file and returns it as a String.
 
