@@ -57,6 +57,8 @@ Roles
 Permissions
 ===========
 
+### Projects
+
   *Member Role*     | *Create*   | *Delete*   | *Modify*   | *Read*
   ----------------- | ---------- | ---------- | ---------- | --------
   Guest             | NO         | NO         | NO         | YES
@@ -65,34 +67,35 @@ Permissions
   Project Manager   | YES        | YES        | YES        | YES
   Job Manager       | NO         | NO         | NO         | YES
 
-   `Projects`
 
-  *Member Role*     *Create*   *Delete*   *Modify*   *Read*
-  ----------------- ---------- ---------- ---------- --------
-  Guest             NO         NO         NO         YES
-  User              YES        NO         NO         YES
-  Script Manager    YES        YES        YES        YES
-  Project Manager   NO         NO         NO         YES
-  Job Manager       NO         NO         NO         YES
+### Scripts
 
-  : `Scripts`
+  *Member Role*     | *Create*   | *Delete*   | *Modify*   | *Read*
+  ----------------- | ---------- | ---------- | ---------- | --------
+  Guest             | NO         | NO         | NO         | YES
+  User              | YES        | NO         | NO         | YES
+  Script Manager    | YES        | YES        | YES        | YES
+  Project Manager   | NO         | NO         | NO         | YES
+  Job Manager       | NO         | NO         | NO         | YES
 
-  *Member Role*     *Create*   *Delete*   *Modify*   *Read*
-  ----------------- ---------- ---------- ---------- --------
-  Guest             NO         NO         NO         YES
-  User              YES        NO         NO         YES
-  Script Manager    YES        YES        YES        YES
-  Project Manager   NO         NO         NO         YES
-  Job Manager       NO         NO         NO         YES
+### Filters
 
-  : `Filters`
+  *Member Role*     | *Create*   | *Delete*   | *Modify*   | *Read*
+  ----------------- | ---------- | ---------- | ---------- | --------
+  Guest             | NO         | NO         | NO         | YES
+  User              | YES        | NO         | NO         | YES
+  Script Manager    | YES        | YES        | YES        | YES
+  Project Manager   | NO         | NO         | NO         | YES
+  Job Manager       | NO         | NO         | NO         | YES
 
-  *Member Role*     *Create*   *Delete*   *Modify*   *Read*
-  ----------------- ---------- ---------- ---------- --------
-  Guest             NO         NO         N/A        YES
-  User              YES        NO         N/A        YES
-  Script Manager    YES        YES        N/A        YES
-  Project Manager   YES        YES        N/A        YES
-  Job Manager       NO         NO         N/A        YES
+### Data Files
 
-  : `Data Files`
+  *Member Role*     | *Create*   | *Delete*   | *Modify*   | *Read*
+  ----------------- | ---------- | ---------- | ---------- | --------
+  Guest             | NO         | NO         N/A        | YES
+  User              | YES        | NO         N/A        | YES
+  Script Manager    | YES        | YES        N/A        | YES
+  Project Manager   | YES        | YES        N/A        | YES
+  Job Manager       | NO         | NO         N/A        | YES
+
+
