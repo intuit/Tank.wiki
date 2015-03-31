@@ -1,6 +1,6 @@
 ![](images/TankLogo.gif)
 
-# Tank Installation guide 
+# Tank Installation Guide 
 
 1. [Preface](Installation_Guide_Preface)
 2. [Introduction](Installation_Guide_Introduction)

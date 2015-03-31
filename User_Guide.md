@@ -1,6 +1,6 @@
 ![](images/TankLogo.gif)
 
-# Tank User guide 
+# Tank User Guide 
 
 1. [Preface](User_Guide_Preface)
 2. [Introduction](User_Guide_Introduction)
