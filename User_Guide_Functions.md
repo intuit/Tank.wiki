@@ -38,48 +38,15 @@ variable ${authId} defined as 51 would result in 51 % 10 = 1.
 ioFunctions
 ===========
 
-getCSVData() -- Gets the value of the first column from the default csv file.
-    equivalent of calling getCSVData('csv-data.txt', 0, false)
-    (deprecated - use explicit csv file name)
 
-> #{ioFunctions.getCSVData()}
-> returns the first column in the default csv file.
-
-getCSVData(int columnIndex) -- Gets the value of the specified column from the default csv file.
-    equivalent of calling getCSVData('csv-data.txt', columnIndex, false)
-    (deprecated - use explicit csv file name)
-    
-    Parameters:
-    1.  columnIndex: Integer Zero indexed column number.
-
-> #{ioFunctions.getCSVData(0)}
-> returns the first column in the default csv file.
-
-getCSVData(int columnIndex, boolean loop)
-
-    Gets the value of the specified column from the default csv file
-    with the specified looping behavior. equivalent of calling
-    getCSVData('csv-data.txt', columnIndex, loop) (deprecated - use
-    explicit csv file name)
-
-    1.  columnIndex: Integer Zero indexed column number.
-    2.  loop: Boolean true to go back to the first line after all lines
-        are read.
-
-    #{ioFunctions.getCSVData(0, true)}
-    returns the first column in the default csv file and loop if it uses
-    all lines.
-
-getCSVData(String fileName)
-
-    Gets the value of the first columnNumber from the specified csv
+getCSVData(String fileName) -- Gets the value of the first columnNumber from the specified csv
     file. equivalent of calling getCSVData(fileName, 0, false)
-
+    Parameters:
     1.  fileName: String indicating the name of the csv file to read
         data from.
 
-    #{ioFunctions.getCSVData('myData.csv')}
-    returns the first column in the csv file myData.csv.
+>    `#{ioFunctions.getCSVData('myData.csv')}`
+>   returns the first column in the csv file myData.csv.
 
 getCSVData(String fileName, int columnIndex)
 
@@ -90,8 +57,8 @@ getCSVData(String fileName, int columnIndex)
         data from.
     2.  columnIndex: Integer Zero indexed column number.
 
-    #{ioFunctions.getCSVData('myData.csv', 1, true)}
-    returns the second column in the csv file myData.csv.
+>    `#{ioFunctions.getCSVData('myData.csv', 1, true)}`
+>    returns the second column in the csv file myData.csv.
 
 getCSVData(String fileName, int columnIndex, boolean loop)
 
