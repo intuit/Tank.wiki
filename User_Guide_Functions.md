@@ -38,29 +38,26 @@ variable ${authId} defined as 51 would result in 51 % 10 = 1.
 ioFunctions
 ===========
 
-getCSVData()
-
-    Gets the value of the first column from the default csv file.
+getCSVData() -- Gets the value of the first column from the default csv file.
     equivalent of calling getCSVData('csv-data.txt', 0, false)
     (deprecated - use explicit csv file name)
 
-    #{ioFunctions.getCSVData()}
-    returns the first column in the default csv file.
+> #{ioFunctions.getCSVData()}
+> returns the first column in the default csv file.
 
-getCSVData(int columnIndex)
-
-    Gets the value of the specified column from the default csv file.
+getCSVData(int columnIndex) -- Gets the value of the specified column from the default csv file.
     equivalent of calling getCSVData('csv-data.txt', columnIndex, false)
     (deprecated - use explicit csv file name)
-
+    
+    Parameters:
     1.  columnIndex: Integer Zero indexed column number.
 
-    #{ioFunctions.getCSVData(0)}
-    returns the first column in the default csv file.
+> #{ioFunctions.getCSVData(0)}
+> returns the first column in the default csv file.
 
 getCSVData(int columnIndex, boolean loop)
 
-:   Gets the value of the specified column from the default csv file
+    Gets the value of the specified column from the default csv file
     with the specified looping behavior. equivalent of calling
     getCSVData('csv-data.txt', columnIndex, loop) (deprecated - use
     explicit csv file name)
@@ -75,7 +72,7 @@ getCSVData(int columnIndex, boolean loop)
 
 getCSVData(String fileName)
 
-:   Gets the value of the first columnNumber from the specified csv
+    Gets the value of the first columnNumber from the specified csv
     file. equivalent of calling getCSVData(fileName, 0, false)
 
     1.  fileName: String indicating the name of the csv file to read
