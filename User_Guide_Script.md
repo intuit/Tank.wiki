@@ -206,7 +206,7 @@ Path
 :   The path to the requested resource. The path can also be
     parameterize with variables.
 
-    \#function.string.concat./services/goldmember/.@authid.:0/.@appserver.:.@port./ajax/logEmail
+    #function.string.concat./services/goldmember/.@authid.:0/.@appserver.:.@port./ajax/logEmail
 
 Method
 

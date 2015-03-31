@@ -18,13 +18,13 @@ will use one of the functions below only once in your script for each
 file you load. The following two functions can be used in Intuit Tank to
 read a file:
 
-\#{ioFunctions.getCSVData(COLUMN\_NUMBER)
+#{ioFunctions.getCSVData(COLUMN\_NUMBER)
 
 :   This function is used to read a default data file associated with
     the project. A Data File is default if there is only one in a
     particular job.
 
-\#{ioFunctions.getCSVData('FILE\_NAME', COLUMN\_NUMBER)
+#{ioFunctions.getCSVData('FILE\_NAME', COLUMN\_NUMBER)
 
 :   This function can be used to read a specific data file when you have
     to read from multiple data files used for the same script or

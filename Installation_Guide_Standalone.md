@@ -54,7 +54,7 @@ On the machine that wil server as the controller.
     `export WATS_PROPERTIES=[TS_HOME]/conf`
 
 13. Start and stop tomcat to initialize the system. Ensure that the
-    settings file is created in \$WATS\_PROPERTIES and that the database
+    settings file is created in $WATS\_PROPERTIES and that the database
     tables are created.
 14. Edit the settings.xml file
     Change the standalone entry to true and change any other settings.

@@ -9,13 +9,13 @@ Functions can be used to manipulate data during test execution. They can
 be used anywhere in place of a Value.
 
 Functions and Variables both use the same format. They start with either
-a \# or \$ and then are enclosed in parentheses. e.g.
-\#{functionType.function(param, param2)} or
-\${functionType.function(param, param2)}. Variables have no parentheses.
-e.g. \${varName}
+a # or $ and then are enclosed in parentheses. e.g.
+#{functionType.function(param, param2)} or
+${functionType.function(param, param2)}. Variables have no parentheses.
+e.g. ${varName}
 
 Functions or variables can be nested in other functions. e.g.
-\#{stringFunctions.base64(ioFunctions.getFileData(fileName)} In this
+#{stringFunctions.base64(ioFunctions.getFileData(fileName)} In this
 example the variable is fileName which is passed to the
 getFileDataFunction which is passed to the base64 function.
 
@@ -33,29 +33,29 @@ Declaring the function
 "Intuit Tank Rocks".
 
 Declaring the function `#{numericFunctions.mod(authId, 10)}` with the
-variable \${authId} defined as 51 would result in 51 % 10 = 1.
+variable ${authId} defined as 51 would result in 51 % 10 = 1.
 
 ioFunctions
 ===========
 
 getCSVData()
 
-:   Gets the value of the first column from the default csv file.
+   Gets the value of the first column from the default csv file.
     equivalent of calling getCSVData('csv-data.txt', 0, false)
     (deprecated - use explicit csv file name)
 
-    \#{ioFunctions.getCSVData()}
+    #{ioFunctions.getCSVData()}
     returns the first column in the default csv file.
 
 getCSVData(int columnIndex)
 
-:   Gets the value of the specified column from the default csv file.
+   Gets the value of the specified column from the default csv file.
     equivalent of calling getCSVData('csv-data.txt', columnIndex, false)
     (deprecated - use explicit csv file name)
 
     1.  columnIndex: Integer Zero indexed column number.
 
-    \#{ioFunctions.getCSVData(0)}
+    #{ioFunctions.getCSVData(0)}
     returns the first column in the default csv file.
 
 getCSVData(int columnIndex, boolean loop)
@@ -69,7 +69,7 @@ getCSVData(int columnIndex, boolean loop)
     2.  loop: Boolean true to go back to the first line after all lines
         are read.
 
-    \#{ioFunctions.getCSVData(0, true)}
+    #{ioFunctions.getCSVData(0, true)}
     returns the first column in the default csv file and loop if it uses
     all lines.
 
@@ -81,7 +81,7 @@ getCSVData(String fileName)
     1.  fileName: String indicating the name of the csv file to read
         data from.
 
-    \#{ioFunctions.getCSVData('myData.csv')}
+    #{ioFunctions.getCSVData('myData.csv')}
     returns the first column in the csv file myData.csv.
 
 getCSVData(String fileName, int columnIndex)
@@ -93,7 +93,7 @@ getCSVData(String fileName, int columnIndex)
         data from.
     2.  columnIndex: Integer Zero indexed column number.
 
-    \#{ioFunctions.getCSVData('myData.csv', 1, true)}
+    #{ioFunctions.getCSVData('myData.csv', 1, true)}
     returns the second column in the csv file myData.csv.
 
 getCSVData(String fileName, int columnIndex, boolean loop)
@@ -107,7 +107,7 @@ getCSVData(String fileName, int columnIndex, boolean loop)
     3.  loop: Boolean true to go back to the first line after all lines
         are read.
 
-    \#{ioFunctions.getCSVData('myData.csv', 1, true)}
+    #{ioFunctions.getCSVData('myData.csv', 1, true)}
     returns the second column in the csv file myData.csv.
 
 getFileData(String fileName)
@@ -117,7 +117,7 @@ getFileData(String fileName)
     1.  fileName: String indicating the name of the csv file to read
         data from.
 
-    \#{ioFunctions.getFileData('myData.txt')}
+    #{ioFunctions.getFileData('myData.txt')}
     returns the contents of the file myData.txt as a String
 
 getFileBytes(String fileName)
@@ -129,7 +129,7 @@ getFileBytes(String fileName)
     1.  fileName: String indicating the name of the csv file to read
         data from.
 
-    \#{ioFunctions.getFileBytes('myData.txt')}
+    #{ioFunctions.getFileBytes('myData.txt')}
     returns the contents of the file myData.txt as a String
 
 String Functions
@@ -141,7 +141,7 @@ concat(String ... values)
 
     1.  values: Strings(comma seperated) The strings to concatenate
 
-    \#{stringFunctions.concat('Turbo', 'Scale', ' Rocks')}
+    #{stringFunctions.concat('Turbo', 'Scale', ' Rocks')}
     will return Intuit Tank Rocks
 
 substring(String subject, int start, int stop)
@@ -157,9 +157,9 @@ substring(String subject, int start, int stop)
     3.  stop: Integer the index at which to end the substring(exclusive)
         (optional)
 
-    \#{stringFunctions.substring('hello world', 6)}
+    #{stringFunctions.substring('hello world', 6)}
     returns world and
-    \#{stringFunctions.substring('hello world', 0, 5)}
+    #{stringFunctions.substring('hello world', 0, 5)}
     returns hello
 
 substringBetween(String subject, String open, String close, int index)
@@ -176,9 +176,9 @@ substringBetween(String subject, String open, String close, int index)
         (required)
     4.  index: the zero based index of the string to return. (optional)
 
-    \#{stringFunctions.substringBetween('yabcz', 'y', 'z')}
+    #{stringFunctions.substringBetween('yabcz', 'y', 'z')}
     returns abc and
-    \#{stringFunctions.substringBetween('yabcz ydefz', 'y', 'z', 1)}
+    #{stringFunctions.substringBetween('yabcz ydefz', 'y', 'z', 1)}
     returns def
 
 randomAlphaLower(int length)
@@ -246,7 +246,7 @@ userIdDate(int prefixLength, String format)
     2.  format: String (required) The date format string to use. If
         empty, will use default for locale.
 
-    \#{stringFunctions.userIdDate(4,'yyyy-MM-dd')}
+    #{stringFunctions.userIdDate(4,'yyyy-MM-dd')}
     produces 'GdGE2011-11-15' on November 15, 2011
 
 userIdFromDate(int prefixLength, String format)
@@ -259,7 +259,7 @@ userIdFromDate(int prefixLength, String format)
     2.  format: String (required) The date format string to use. If
         empty, will use default for locale.
 
-    \#{stringFunctions.userIdFromDate(4,'yyyy-MM-dd')}
+    #{stringFunctions.userIdFromDate(4,'yyyy-MM-dd')}
     produces 'GdGE2011-11-15' on November 15, 2011
 
 userIdFromRange(int minId, int maxId)
@@ -270,7 +270,7 @@ userIdFromRange(int minId, int maxId)
     1.  minId: Integer (required) The minmum id of the range.
     2.  maxId: Integer (required) The maximum id of the range.
 
-    \#{stringFunctions.userIdFromRange(1,1000)}
+    #{stringFunctions.userIdFromRange(1,1000)}
     produces an unique integer between 1 and 1000
 
 toBase64(String toEncode)
@@ -309,7 +309,7 @@ addDays(int days, String format)
     2.  format: String The date format string to use. If empty, will use
         default for locale.
 
-    \#{dateFunctions.addDays(5,'yyyy-MM-dd')}
+    #{dateFunctions.addDays(5,'yyyy-MM-dd')}
     produces '2011-11-20' on November 15, 2011
 
 currentDate(String format, String timeZone)
@@ -322,7 +322,7 @@ currentDate(String format, String timeZone)
         'America/Los\_Angeles', or 'GMT'). If empty, will use default
         for locale.
 
-    \#{dateFunctions.currentDate('yyyy-MM-dd', 'PST')}
+    #{dateFunctions.currentDate('yyyy-MM-dd', 'PST')}
     produces '2011-11-15' on November 15, 2014
 
 currentTimeMilis()
@@ -330,7 +330,7 @@ currentTimeMilis()
 :   Gets the current Time in miliseconds since January 1, 1970. (Unix
     epoch time)
 
-    \#{dateFunctions.currentTimeMilis()}
+    #{dateFunctions.currentTimeMilis()}
     produces a long number like '1357842009812'
 
 Monetary Functions
@@ -343,7 +343,7 @@ randomPositive(int length)
     1.  length: Integer (required) The number of digits in the whole
         amount.
 
-    \#{monetaryFunctions.randomPositive(3)}
+    #{monetaryFunctions.randomPositive(3)}
     produces a random monetary amount between 100.00 and 999.99
 
 randomNegative(int length)
@@ -353,7 +353,7 @@ randomNegative(int length)
     1.  length: Integer (required) The number of digits in the whole
         amount.
 
-    \#{monetaryFunctions.randomNegative(3)}
+    #{monetaryFunctions.randomNegative(3)}
     produces a random monetary amount between -100.00 and -999.99
 
 Numeric Functions
@@ -366,7 +366,7 @@ add(double... values)
     1.  values: Doubles (required) Variable number of number to add
         together.
 
-    \#{numericFunctions.add(3,2,6)}
+    #{numericFunctions.add(3,2,6)}
     results in 3 + 2 + 6 = 11
 
 subtract(double... values)
@@ -375,7 +375,7 @@ subtract(double... values)
 
     1.  values: Doubles (required) Variable number of number to subtract
 
-    \#{numericFunctions.subtract(10,2,3)}
+    #{numericFunctions.subtract(10,2,3)}
     results in 10 - 2 - 3 = 5
 
 mod(int value, int modulo)
@@ -386,7 +386,7 @@ mod(int value, int modulo)
     1.  value: Integer (required) The number ot modulo.
     2.  modulo: Integer (required) The.
 
-    \#{numericFunctions.mod(5,4)}
+    #{numericFunctions.mod(5,4)}
     results in 5 % 4 = 1
 
 randomPositiveWhole(int length)
@@ -396,7 +396,7 @@ randomPositiveWhole(int length)
     1.  length: Integer (required) The number of digits in the whole
         amount.
 
-    \#{numericFunctions.randomPositiveWhole(3)}
+    #{numericFunctions.randomPositiveWhole(3)}
     produces a random value between 100 and 999
 
 randomNegativeWhole(int length)
@@ -406,7 +406,7 @@ randomNegativeWhole(int length)
     1.  length: Integer (required) The number of digits in the whole
         amount.
 
-    \#{numericFunctions.randomNegativeWhole(3)}
+    #{numericFunctions.randomNegativeWhole(3)}
     produces a random value between -100 and -999
 
 randomPositiveFloat(int length, int decimalPlaces)
@@ -418,7 +418,7 @@ randomPositiveFloat(int length, int decimalPlaces)
     2.  decimalPlaces: Integer (required) The number of digits after the
         decimal.
 
-    \#{numericFunctionS.randompPositiveFloat(3,2)}
+    #{numericFunctionS.randompPositiveFloat(3,2)}
     produces a random value between 100.00 and 999.99
 
 randomNegativeFloat(int length, int decimalPlaces)
@@ -430,7 +430,7 @@ randomNegativeFloat(int length, int decimalPlaces)
     2.  decimalPlaces: Integer (required) The number of digits after the
         decimal.
 
-    \#{numericFunctions.randomNegativeFloat(3,2)}
+    #{numericFunctions.randomNegativeFloat(3,2)}
     produces a random value between -100.00 and -999.00
 
 random(int min, int max)
@@ -440,7 +440,7 @@ random(int min, int max)
     1.  min: Integer (optional) The minimum value to return. default 0.
     2.  max: Integer (required) maximum value to return.
 
-    \#{numericFunctions.random(4,10)}
+    #{numericFunctions.random(4,10)}
     produces a random value between 4 and 10
 
 Tax Functions
@@ -454,5 +454,5 @@ getSsn(long startSSN)
 
     1.  startSSN: Integer The starting number to use as a ssn.
 
-    \#{taxFunctions.getSsn(562000000)}
+    #{taxFunctions.getSsn(562000000)}
     returns the next ssn requested after the given number.

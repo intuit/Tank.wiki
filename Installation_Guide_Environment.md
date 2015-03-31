@@ -234,7 +234,7 @@ Create Controller Instance and AMI
     type="javax.sql.Datasource" /\>
 
 19. Start and stop tomcat to initialize the system. Ensure that the
-    settings file is created in \$WATS\_PROPERTIES and that the database
+    settings file is created in $WATS\_PROPERTIES and that the database
     tables are created.
 20. Select the instance and choose
     Create Image (EBS AMI)
