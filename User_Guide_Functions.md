@@ -48,7 +48,7 @@ getCSVData(String fileName) -- Gets the value of the first columnNumber from the
 
 > **Example**
 >
->`#{ioFunctions.getCSVData('myData.csv')}`
+>`#{ioFunctions.getCSVData('myData.csv')}`  
 >returns the first column in the csv file myData.csv.
 
 getCSVData(String fileName, int columnIndex) -- Gets the value of the specified columnNumber from the specified csv
@@ -61,7 +61,7 @@ getCSVData(String fileName, int columnIndex) -- Gets the value of the specified 
 
 > **Example**
 >
->    `#{ioFunctions.getCSVData('myData.csv', 1, true)}`
+>    `#{ioFunctions.getCSVData('myData.csv', 1, true)}`  
 >    returns the second column in the csv file myData.csv.
 
 getCSVData(String fileName, int columnIndex, boolean loop) -- Gets the value of the specified columnNumber from the specified csv
