@@ -1,6 +1,6 @@
 ![](images/TankLogo.gif)
 
-[Contents](User_Guide)
+`[Contents](User_Guide)
 | [Preface](User_Guide_Preface)
 | [Introduction](User_Guide_Introduction)
 | [Projects](User_Guide_Project)
@@ -10,7 +10,7 @@
 | [Functions](User_Guide_Functions)
 | [Tools](User_Guide_Tools)
 | [Users](User_Guide_User)
-| Admin
+| Admin`
 
 Administration
 ==============
