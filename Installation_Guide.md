@@ -2,9 +2,10 @@
 
 # Tank Installation guide 
 
-1. [Introduction](Introduction)
-2. [Architecture](Architecture)
-3. [Environment](Environment)
-4. [Standalone](Standalone)
-5. [Deployment](Deployment)
-6. [Configuration](Configuration)
+1. [Preface](Preface)
+2. [Introduction](Introduction)
+3. [Architecture](Architecture)
+4. [Environment](Environment)
+5. [Standalone](Standalone)
+6. [Deployment](Deployment)
+7. [Configuration](Configuration)
