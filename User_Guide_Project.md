@@ -35,29 +35,29 @@ you can set the properties of the project as well as run a test.
 Global Properties
 -----------------
 
-Name
+* Name
 
     The name of the Project. This must be unique.
 
-Simulation Time
+* Simulation Time
 
     This is the length of the test and should be filled in if the
     `Simulation Time Reached` option is chosen. If
     `Scripts Loops Completed` is chosen, this field is ignored.
 
-Ramp Time
+* Ramp Time
 
     This is how quickly test users should be added. For example, if the
     total number of Users is 3000, the Ramp Time is 15 minutes, and the
     User Increment is 1, then 3.33 users will be added every second.
 
-Owner
+* Owner
 
     The owner of this Project. Owners and Adminstrators have specific
     rights to Projects within Intuit Tank. See Security for more
     information.
 
-Total Users
+* Total Users
 
     This is a read oly field that will total the users for all the
     regions configured on the `Users And Times` tab.
@@ -69,13 +69,13 @@ Users and Times is where you configure the number of users that will be
 simulated in your test and how the load will be generated and
 terminated.
 
-Users
+* Users
 
     Enter the number of users for each Amazon EC2 region to simulate.
     Regions are the Amazon data center locations. Available regions are
     configured by the administrator.
 
-Run Scripts Until
+* Run Scripts Until
 
     -   Simulation Time Reached
         - Run scripts until simulation time has been reached. Will run
@@ -85,7 +85,7 @@ Run Scripts Until
     -   Scripts Loops Completed
         - Run the script once then terminate the user.
 
-Workload Type
+* Workload Type
 
     -   Increasing
         - Users will be added for the length of time specified in the
@@ -95,12 +95,12 @@ Workload Type
     -   Steady State
         - Start all the users at once.
 
-Initial Users
+* Initial Users
 
     The number of users to simulate immediately when the test starts.
     The typical value is 0.
 
-User Increment
+* User Increment
 
     The number of users to add at a time during the Ramp Time. The
     typical value is 1.
@@ -225,31 +225,31 @@ run it exactly as it is set up at the time. A pop up will show the
 details of the job you are going to run. After you schedule a job you
 will automatically be taken to the Job Queue tab.
 
-Name
+* Name
 
     The name of the job.
 
-Logging Profile
+* Logging Profile
 
     How verbose the agent logs should be.
 
-Stop Behavior
+* Stop Behavior
 
     Where you want the script to exit when stop command is issued.
 
-Location
+* Location
 
     Where the test is running. Configured by the administrator.
 
-Agent Instance Type
+* Agent Instance Type
 
     The instance type for the agent.
 
-Max Users per Agent
+* Max Users per Agent
 
     The number of users each agent should run.
 
-Assign Elastic Ips
+* Assign Elastic Ips
 
     Whether the agents should use an elastic ip that you have reserved.
     If no ips are available, then the agent will not get an Elastic IP.
