@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/intuit/tank/master/src/TankLogo.gif)
 
-[Environment](Environment) | [Contents](Installation_Guide) | [Deployment](Deployment)
+[Environment](Installation_Guide_Environment) | [Contents](Installation_Guide) | [Deployment](Installation_Guide_Deployment)
 
 Standalone
 ==========
