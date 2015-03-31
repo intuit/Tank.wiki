@@ -1,8 +1,9 @@
 ![](https://raw.githubusercontent.com/intuit/tank/master/src/TankLogo.gif)
+
 [Environment](Environment) | [Contents](Installation_Guide) | [Deployment](Deployment)
 
-Standalone Environment
-======================
+Standalone
+==========
 
 For standalone deployments, you will need to install the controller,
 database, and as many agent machines as needed. These steps assume that
@@ -63,19 +64,19 @@ On the machine that wil server as the controller.
     \<GlobalNamingResources\> tag add the following replacing values
     appropriately:
 
-    \<Resource name="jdbc/watsDS" auth="Container"
-    type="javax.sql.DataSource" maxActive="100" maxIdle="30"
-    maxWait="10000" username="admin" password="replace\_password\_here"
-    driverClassName="com.mysql.jdbc.Driver"
-    url="jdbc:mysql://replace\_host\_name\_here:3306/replace\_db\_name\_here?autoReconnect=true"
-    /\>
+        <Resource name="jdbc/watsDS" auth="Container"
+                         type="javax.sql.DataSource"
+                         maxActive="100" maxIdle="30" maxWait="10000"
+                         username="admin"  password="replace_password_here"
+                         driverClassName="com.mysql.jdbc.Driver"
+                         url="jdbc:mysql://replace_host_name_here:3306/replace_db_name_here?autoReconnect=true" />
 
 16. Add Datasource definition to context.xml
     edit the file [TOMCAT\_HOME]/conf/context.xml. Inside the
     \<Context\> tag add the following:
 
-    \<ResourceLink global='jdbc/watsDS' name='jdbc/watsDS'
-    type="javax.sql.Datasource" /\>
+        <ResourceLink global='jdbc/watsDS' name='jdbc/watsDS'
+                        type="javax.sql.Datasource" />
 
 Create Agents
 =============
@@ -91,4 +92,3 @@ script.
     `unzip agent-standalone-pkg.zip`
 
 3.  Read the README.txt for further instructions
-
