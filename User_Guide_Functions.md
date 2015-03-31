@@ -40,7 +40,7 @@ ioFunctions
 
 getCSVData()
 
-   Gets the value of the first column from the default csv file.
+    Gets the value of the first column from the default csv file.
     equivalent of calling getCSVData('csv-data.txt', 0, false)
     (deprecated - use explicit csv file name)
 
@@ -49,7 +49,7 @@ getCSVData()
 
 getCSVData(int columnIndex)
 
-   Gets the value of the specified column from the default csv file.
+    Gets the value of the specified column from the default csv file.
     equivalent of calling getCSVData('csv-data.txt', columnIndex, false)
     (deprecated - use explicit csv file name)
 
