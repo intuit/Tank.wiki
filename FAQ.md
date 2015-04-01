@@ -12,7 +12,7 @@ No. Tank can run in standalone mode, however, it is designed to run in the cloud
 ---
 
 #### <a name="faq2"></a>Can I run the mysql database locally instead of RDS?
-No. You can set up any database instance you want. if you do not use RDS you will need to arrange to back it up to prevent data loss in the case that the instance fails or is terminated unexpectedly.
+No. You can set up any database instance you want. If you do not use RDS you will need to arrange to back it up to prevent data loss in the case that the instance fails or is terminated unexpectedly.
 
 ---
 
