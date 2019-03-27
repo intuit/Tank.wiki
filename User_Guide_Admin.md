@@ -45,7 +45,7 @@ Log viewer
 
 ![](images/admin/admin_4.png)
 
-The log viewer alows you to see the server logs. It works like the tail
+The log viewer allows you to see the server logs. It works like the tail
 Linux command.
 
 [Contents](User_Guide)
