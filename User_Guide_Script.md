@@ -284,25 +284,25 @@ make up a request:
         > -   If-Modified-Since
         > -   Content\* (Content-Type, Content-Length)
 
-    -   Response Header
+    -   Response Header -
         Response Headers are read only. They are here to help you in
         creating validation or assignments.
 
-    -   Request Cookies
+    -   Request Cookies -
         Cookies lets you see which cookies were set when the request was
         made. However, only cookies that are set from variables are
         replayed.
 
-    -   Response Cookies
+    -   Response Cookies -
         Response Cookies are read only.
 
-    -   Query String
+    -   Query String -
         Used primarily with GET requests.
 
-    -   Post Data
+    -   Post Data -
         Only valid for POST requests.
 
-    -   Validation
+    -   Validation -
         Perform validation specified. If validation fails, the On Fail
         action is performed. Key is the xpath or expression for the
         value.
