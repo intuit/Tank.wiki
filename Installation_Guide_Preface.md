@@ -19,7 +19,7 @@ employed by Intuit Tank.
 Intuit Tank is meant to be an integrated testing solution for driving
 load against production systems. It includes a central controller for
 coordinating test agents and driving the UI for setting up and reporting
-on the tests. THe agents are instantiated on demand and terminated when
+on the tests. The agents are instantiated on demand and terminated when
 they are no longer needed. This helps keep the costs of running large
 tests to a minimum.
 
