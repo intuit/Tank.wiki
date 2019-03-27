@@ -39,7 +39,7 @@ Editing a Project
 =================
 
 You can click on the edit icon at the far right of the project row or
-click the name of the Project to edit a project. From the edit screends,
+click the name of the Project to edit a project. From the edit screen,
 you can set the properties of the project as well as run a test.
 
 Global Properties
@@ -63,13 +63,13 @@ Global Properties
 
 * Owner
 
-    The owner of this Project. Owners and Adminstrators have specific
+    The owner of this Project. Owners and Administrators have specific
     rights to Projects within Intuit Tank. See Security for more
     information.
 
 * Total Users
 
-    This is a read oly field that will total the users for all the
+    This is a read only field that will total the users for all the
     regions configured on the `Users And Times` tab.
 
 Users And Times
@@ -90,7 +90,7 @@ terminated.
     -   Simulation Time Reached
         - Run scripts until simulation time has been reached. Will run
         trough the script once in its entirety regardless of the
-        simulation time ant then continur running the last script group
+        simulation time and then continue running the last script group
         until the simulation time has been reached.
     -   Scripts Loops Completed
         - Run the script once then terminate the user.
@@ -207,14 +207,14 @@ Email Notifications can be attached to different lifecycle events. An
 email will be sent when the event happens.
 
 Use the `Add Notification` button to add a notification. Enter the email
-address or addresses seperated by commas. Then select the lifecycle
-events that this notificaiton should listen for.
+address or addresses separated by commas. Then select the lifecycle
+events that this notificaton should listen for.
 
 Variables
 ---------
 
 Global variables can be set for the project. You can allow these
-varaibles to be overridden by the scripts of to be immutable (default).
+variables to be overridden by the scripts of to be immutable (default).
 
 Use the `Add Variable` button and fill in the key and the value.
 
@@ -272,7 +272,7 @@ will automatically be taken to the Job Queue tab.
 Job Queue
 ---------
 
-The Job Queue show all the jobs tht have been scheduled or run. It
+The Job Queue show all the jobs that have been scheduled or run. It
 allows you to control the execution of the test and monitor the current
 state of the test.
 
