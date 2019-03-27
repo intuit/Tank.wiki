@@ -12,7 +12,7 @@
 Standard Environment
 ====================
 
-Setting up the environment involves Getting an account with Amazon, and
+Setting up the environment involves getting an account with Amazon, and
 creating various resources such as AMIs, Security Keys, Security Zones,
 and EBS volumes.
 
@@ -43,7 +43,7 @@ controller and agent instances.
 
     1.  Log in to the amazon console from
         http://aws.amazon.com/
-    2.  In the top right corner where the account name show up, click it
+    2.  In the top right corner where the account name shows up, click it
         and select
         Security Credentials
         from the drop down menu.
@@ -121,7 +121,7 @@ instead.
     RDS
     tab
 3.  Click on
-    Instaces
+    Instances
     link in left navigation panel
 4.  Click the
     Launch DB Instance
@@ -195,7 +195,7 @@ Create Controller Instance and AMI
 9.  Connect to the instance
     `ssh -i $AWS_KEY root@[instance]`
 
-10. Downlaod and Install Tomcat 6x from apache
+10. Download and Install Tomcat 6x from apache
     `wget http://tomcat.apache.org/download-60.cgi`
 
 11. Download mysql connector and install in TOMCAT\_HOME/lib
