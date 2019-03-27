@@ -21,13 +21,13 @@ conjunction with Intuit Tank.
 Clicking the `Tools` tab takes the user to the main screen, which has
 links to downloads and pages for launching the tools as java applets.
 
-There are two sections of links for the tools, Applets and Downlaodable
+There are two sections of links for the tools, Applets and Downloadable
 Tools.
 
 Applets
 =======
 
-Applets are rich clients that are run using java Applet technology. they
+Applets are rich clients that are run using java Applet technology. They
 access system resources so are signed using a self signed certificate.
 This will prompt you to trust the applet when you launch it.
 
