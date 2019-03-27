@@ -118,7 +118,7 @@ String Functions
 * concat(String ... values) -- Concatenates the given strings
 
     Parameters:
-    1.  values: Strings(comma seperated) The strings to concatenate
+    1.  values: Strings(comma separated) The strings to concatenate
 
     > **Example**
     >
@@ -151,10 +151,10 @@ String Functions
     1.  subject: String the string from which the substring is to be
         found (required)
     2.  open: the String before the substring, may be null (if null will
-        return the substring before the first occurance of the close
+        return the substring before the first occurrence of the close
         param) (required)
     3.  close: the String after the substring, may be null (if null will
-        return the substring after the last occurance of the open param)
+        return the substring after the last occurrence of the open param)
         (required)
     4.  index: the zero based index of the string to return. (optional)
 
@@ -239,11 +239,11 @@ String Functions
     >`#{stringFunctions.userIdFromDate(4,'yyyy-MM-dd')}`  
     >returns 'GdGE2011-11-15' on November 15, 2011
 
-* userIdFromRange(int minId, int maxId) -- Generates a Integer user Id from the given range. Will distribute
+* userIdFromRange(int minId, int maxId) -- Generates an Integer user Id from the given range. Will distribute
     these ids equally among the different agents.
 
     Parameters:
-    1.  minId: Integer (required) The minmum id of the range.
+    1.  minId: Integer (required) The minimum id of the range.
     2.  maxId: Integer (required) The maximum id of the range.
 
     > **Example**
@@ -292,7 +292,7 @@ Date Functions
     Parameters:
     1.  format: String The date format string to use. If empty, will use
         default for locale.
-    2.  timeZone: String (optional) The timezone to use. ()e.g. 'PST',
+    2.  timeZone: String (optional) The timezone to use. (e.g. 'PST',
         'America/Los\_Angeles', or 'GMT'). If empty, will use default
         for locale.
 
@@ -301,7 +301,7 @@ Date Functions
     >`#{dateFunctions.currentDate('yyyy-MM-dd', 'PST')}`  
     >returns '2011-11-15' on November 15, 2014
 
-* currentTimeMilis() -- Gets the current Time in miliseconds since January 1, 1970. (Unix
+* currentTimeMilis() -- Gets the current Time in milliseconds since January 1, 1970. (Unix
     epoch time)
 
 
@@ -363,7 +363,7 @@ Numeric Functions
     operation
 
     Parameters:
-    1.  value: Integer (required) The number ot modulo.
+    1.  value: Integer (required) The number of modulo.
     2.  modulo: Integer (required) The.
 
     > **Example**
