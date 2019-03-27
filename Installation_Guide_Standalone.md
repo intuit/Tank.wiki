@@ -19,9 +19,9 @@ you have java installed on all machines needed.
 Install Server Components
 =========================
 
-On the machine that wil server as the controller.
+On the machine that will serve as the controller.
 
-1.  Downlaod and Install Tomcat 6x from apache
+1.  Download and Install Tomcat 6x from apache
     `http://tomcat.apache.org/download-60.cgi`
 
 2.  Download mysql connector and install in TOMCAT\_HOME/lib
