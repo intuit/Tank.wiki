@@ -17,7 +17,7 @@ Scripts
 
 Scripts are accessed from the `Scripts` navigation link.
 
-A Intuit Tank performance script is a preset of steps that virtual users
+An Intuit Tank performance script is a preset of steps that virtual users
 will execute during a load test. A step can be composed from one of the
 following step types:
 
@@ -28,12 +28,12 @@ following step types:
 -   Clear Session
 -   Logic
 
-In the Scripts section we will cover how to create and modify a Intuit
+In the Scripts section we will cover how to create and modify an Intuit
 Tank script. First we will go over the steps of creating a script by
 importing a proxy recording. The modifying portion will be broken into 2
 parts. The first part will go through the general steps of editing a
 script (i.e. modifying requests, deleting requests and saving your
-changes). The second part will go over on how to add one of the 5
+changes). The second part will go over how to add one of the 5
 request types to a script.
 
 Importing a recorded script
@@ -119,9 +119,8 @@ Reordering Steps
 ================
 
 1.  To move a step you will need to click on the button labeled
-    Reorder Steps
-    . A pop up window labeled Reorder Steps will appear.
-2.  User the buttons to move steps up or down in the list. You can also
+    Reorder Steps. A pop up window labeled Reorder Steps will appear.
+2.  Use the buttons to move steps up or down in the list. You can also
     drag the steps to the new order.
 3.  Click on the Save button to save the new ordering.
 
@@ -184,7 +183,7 @@ for a specific amount of time.
     Key
     field you will define your variable name.
 3.  For Think Time you will need to enter the Minimum and Maximum time
-    in miliseconds. For Sleep Time you just need to enter a single
+    in milliseconds. For Sleep Time you just need to enter a single
     value.
 4.  Click on the
     Add
@@ -197,7 +196,7 @@ Http Request
 
 In Intuit Tank a request is either a HTTP(S) GET or POST request. Before
 we go through the steps of adding a new request, we will go over what
-makes up the basic request. First will start with the fields that can
+makes up the basic request. First we'll start with the fields that can
 make up a request:
 
 * Host
@@ -214,7 +213,7 @@ make up a request:
 * Path
 
     The path to the requested resource. The path can also be
-    parameterize with variables.
+    parameterized with variables.
 
     `#{rootContext}/ajax/logEmail`
 
@@ -275,7 +274,7 @@ make up a request:
     -   Request Headers
         > **Note**
         >
-        > Not all Heders are re-played. The following are filtered out:
+        > Not all Headers are re-played. The following are filtered out:
         >
         > -   Host
         > -   Cookie
@@ -287,7 +286,7 @@ make up a request:
 
     -   Response Header
         Response Headers are read only. They are here to help you in
-        creating validation or assignemnts.
+        creating validation or assignments.
 
     -   Request Cookies
         Cookies lets you see which cookies were set when the request was
@@ -324,7 +323,7 @@ make up a request:
         > **Note**
         >
         > The Response body is added as the variable RESPONSE\_BODY for
-        > requests that return a text-based resonse and can be used in
+        > requests that return a text-based response and can be used in
         > expressions.
 
 4.  Click on the
@@ -344,7 +343,7 @@ Logic
 =====
 
 Inserting this step allows the user to use javascript to control the
-flow of the script, change varaible values, or perform any logic that is
+flow of the script, change variable values, or perform any logic that is
 too complex for the normal operations.
 
 Logic step scripts are written in javascript. They have access to the
