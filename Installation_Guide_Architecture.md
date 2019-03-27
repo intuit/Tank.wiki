@@ -51,7 +51,7 @@ Cloud Services Used
     Identity and access management is used to control access and
     permissions to cloud resources.
 
-Most of the above service can be replaced using local services if need
+Most of the above services can be replaced using local services if need
 be.
 
 [Contents](Installation_Guide) 
