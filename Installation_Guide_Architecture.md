@@ -37,10 +37,17 @@ Cloud Services Used
     Simple Storage Service is used to store document-based items such as
     data files and response time reports.
 
-* DynamoDb
-    DynamoDb is a key value data store used to collect response metrics
-    during the execution of a test. They are typically aggregated after
-    the test is run.
+* CloudWatch Metrics
+    Agent custom metrics, Response time and count metrics are sent (live) during the execution
+    of a test. They can be charted and used in dashboards in the AWS Console.
+
+* CloudWatch Logs
+    Agent logs are sent (live) during testing. Logs can be parsed and charted
+    in dashboards along with metrics.
+
+* AWS X-ray
+    OpenTracing collected on the controller to identify and troubleshoot the root
+    cause of performance issues and errors.
 
 * RDS
     Relational Data Service (Mysql) is used to store the meta data about
